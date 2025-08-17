@@ -1,0 +1,101 @@
+/* HelpPage.css */
+
+.help-container {
+  background-color: #393E46;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+}
+
+.help-content {
+  width: 90%;
+  max-width: 800px;
+  margin: 60px auto;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.help-content h2 {
+  font-size: 2rem;
+  color: black;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.intro-text {
+  font-size: 1.1rem;
+  color: #555;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.help-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.help-form textarea {
+  resize: vertical;
+  padding: 16px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background-color: #f9fafb;
+  width: 100%;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.help-form textarea:focus {
+  border-color: #3b82f6;
+  background-color: #fff;
+}
+
+.help-form button {
+  align-self: center;
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: #ffffff;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.help-form button:hover {
+  background: linear-gradient(135deg, #1d4ed8, #1e40af);
+  transform: translateY(-1px);
+}
+
+.thank-you {
+  text-align: center;
+  color: #16a34a;
+  font-weight: 500;
+  margin-top: 20px;
+}
+
+.contact-box {
+  margin-top: 40px;
+  background-color: #f1f5f9;
+  padding: 24px;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid #dbeafe;
+}
+
+.contact-box h3 {
+  color: #1e40af;
+  margin-bottom: 12px;
+}
+
+.contact-box p {
+  margin: 6px 0;
+  color: #333;
+}
